@@ -6,6 +6,16 @@
   align-items: center;
 }
 
+.interestPics {
+  width: 100%;
+  margin: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
 .cards {
   width: 100%;
   margin: 20px;
